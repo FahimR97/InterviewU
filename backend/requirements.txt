@@ -1,5 +1,5 @@
 pytest==9.2.0
-boto3==1.44.18
+boto3==1.44.23
 flake8==7.5.0
-black==26.10.1
+black==26.12.0
 requests==2.34.2
